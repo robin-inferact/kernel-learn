@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "${workspaceFolder}/gemm",
+    "file": "${workspaceFolder}/gemm/gemm.cu",
+    "command": "/usr/local/cuda/bin/nvcc -std=c++17 -arch=sm_100a -I/usr/local/cuda/include -I/home/${USER}/cutlass/include -c ${workspaceFolder}/gemm/gemm.cu"
+  }
+]
